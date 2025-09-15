@@ -19,13 +19,13 @@ Install Scapy using pip:
 ```bash
 pip install scapy
 
-### Usage
+Usage:
 Run the sniffer with admin privleges to capture packets
 
 ```bash
 sudo python3 packet_sniffer.py
 
-### Known IPs
+Known IPs:
 By default, the script considers the following IP prefixes as known:
 
 142. Google
@@ -36,6 +36,7 @@ By default, the script considers the following IP prefixes as known:
 17. Apple
 239. SSDP
 224. mDNS
+(I know theres a lot more that are known, adding later)
 
 ### Example Output
 2025-09-13 20:10:45 | 10.xx.xx.xx -> 142.251.32.106 | UDP | Src: Known | Dst: Known
